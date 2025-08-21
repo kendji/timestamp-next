@@ -1,0 +1,455 @@
+[
+    {
+        "s_m_koutei_set": {
+            "koutei_set_id": 1,
+            "seihin_id": 10,
+            "koutei_id": 5,
+            "koutei_jinjo": 2,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:04:28.420509",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:04:28.420521",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_d_achievements_gannt": {
+            "achievements_gannt_id": 100,
+            "kouteihyo_id": 200,
+            "syo_koutei_group_id": 300,
+            "proc_from": "2024-02-23T12:34:56",
+            "proc_to": "2024-02-24T15:00:00",
+            "proc_syohin_su": 50,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:04:28.420509",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:04:28.420521",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_d_kouteihyo": {
+            "kouteihyo_id": 500,
+            "production_id": 600,
+            "syo_koutei_group_id": 700,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:04:28.420509",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:04:28.420521",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_d_role_controller": {
+            "role_id": 1,
+            "controller": 101,
+            "value": 2,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:04:28.420509",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:04:28.420521",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_d_syo_koutei_sou_list": {
+            "syo_koutei_set_id": 1000,
+            "syo_koutei_group_id": 1100,
+            "sagyo_id": 1200,
+            "souchi_id": 1300,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:04:28.420509",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:04:28.420521",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_befaft_group": {
+            "befaft_group_id": 1,
+            "befaft_group_name": "Preparation Group A",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:23:30.993070",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:23:30.993081",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_befaft_group_syosai": {
+            "befaft_set_id": 1,
+            "befarft_group_id": 1,
+            "seihi_id": 1001,
+            "koutei_id": 2001,
+            "syo_koutei_id": 3001,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:06:45.895412",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:06:45.895412",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_color_mst": {
+            "color_id": 1,
+            "color_code": "FF5733",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:06:45.895412",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:06:45.895412",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_cool_day_mst": {
+            "cool_day_id": 1,
+            "day": "2024-02-24",
+            "default_flag": true,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:06:45.895412",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:06:45.895412",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_cool_time_mst": {
+            "cool_time_id": 1,
+            "cool_day_id": 1,
+            "cool_from": "0800",
+            "cool_to": "1700",
+            "default_flag": 1,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:06:45.895412",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:06:45.895412",
+            "update_user": "admin",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_han_mst": {
+            "han_id": 1,
+            "store_id": 101,
+            "han_code": "HAN2024",
+            "han_name": "第1製造部",
+            "han_color": 3,
+            "deletedFlag": false,
+            "createdAt": "2024-02-25T10:00:00Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-26T12:00:00Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_kado_dya_mst": {
+            "kado_dya_id": 1,
+            "han_id": 1,
+            "day": "2024-02-25",
+            "han_flag": true,
+            "default_flag": false,
+            "deletedFlag": false,
+            "createdAt": "2024-02-25T10:00:00Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-26T12:00:00Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_kado_time_mst": {
+            "kado_time_id": 1,
+            "kado_day_id": 1,
+            "kado_from": "0800",
+            "kado_to": "1700",
+            "deletedFlag": false,
+            "createdAt": "2024-02-25T10:00:00Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-26T12:00:00Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_konsai_group": {
+            "konasai_group_id": 1,
+            "konasai_group_name": "混載グループA",
+            "deletedFlag": false,
+            "createdAt": "2024-02-25T10:00:00Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-26T12:00:00Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_konsai_group_syosai": {
+            "konasai_group_set_id": 1,
+            "konasai_group_id": 1,
+            "seihin_id": 101,
+            "koutei_id": 201,
+            "syo_koutei_id": 301,
+            "deletedFlag": false,
+            "createdAt": "2024-02-25T10:00:00Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-26T12:00:00Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_koutei_mst": {
+            "koutei_id": 1,
+            "han_id": "A1",
+            "koutei_code": "K123",
+            "koutei_name": "組立工程",
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T15:00:00.123Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T10:30:00.456Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_d_gannt": {
+            "gannt_id": 101,
+            "kouteihyo_id": 201,
+            "proc_from": "2024-02-24T08:00:00.000Z",
+            "proc_to": "2024-02-24T12:00:00.000Z",
+            "keikaku_seihin_su": 500,
+            "proc_syohin_su": 450,
+            "proc_kijun_date": "2024-02-24T00:00:00.000Z",
+            "lock_flag": false,
+            "souchi_sagyo_flag": 2,
+            "souchi_id": 301,
+            "souchi_over_flag": false,
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T15:00:00.123Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T10:30:00.456Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_main_gannt": {
+            "main_gannt_id": 401,
+            "syo_koutei_group_id": 501,
+            "proc_from": "08:00",
+            "start_days": "1",
+            "proc_to": "12:00",
+            "end_days": "1",
+            "std_proc_syohin_su": 1000,
+            "proc_time": 4.0,
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T15:00:00.123Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T10:30:00.456Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_production": {
+            "production_id": 601,
+            "seihin_id": 701,
+            "denpyo_no": "D-1001",
+            "production_amount": 1000,
+            "min_production_amount": 800,
+            "proc_from": "2024-02-24T08:00:00.000Z",
+            "nouki_datetime": "2024-03-01T12:00:00.000Z",
+            "start_datetime": "2024-02-23T08:00:00.000Z",
+            "proc_to": "2024-02-24T12:00:00.000Z",
+            "proc_time": 4.0,
+            "kado_jikangai_flag": false,
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T15:00:00.123Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T10:30:00.456Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_role_mst": {
+            "role_id": 801,
+            "role_name": "管理者",
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T15:00:00.123Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T10:30:00.456Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_role_setting": {
+            "role_setting_id": 1,
+            "controller": 1001,
+            "controller_name": "UserManagement",
+            "types": "Read",
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T12:34:56.789Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T15:00:00.123Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_sagyo_mst": {
+            "sagyo_id": 2001,
+            "sagyo_code": "TASK01",
+            "sagyo_name": "Assembly Task",
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T12:34:56.789Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T15:00:00.123Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_seihin_mst": {
+            "seihin_id": 3001,
+            "seihin_code": "P001",
+            "seihin_name": "Product A",
+            "seihin_color": 1,
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T12:34:56.789Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T15:00:00.123Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_souchi_mst": {
+            "souchi_id": 4001,
+            "souchi_code": "M001",
+            "souchi_name": "Machine A",
+            "daisu": 5,
+            "status": "Operating",
+            "deletedFlag": false,
+            "createdAt": "2024-02-24T12:34:56.789Z",
+            "create_user": "admin",
+            "updata_ata": "2024-02-25T15:00:00.123Z",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_store_mst": {
+            "store_id": 1,
+            "store_code": "ST001",
+            "store_name": "Main Store",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576062",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576076",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_syo_koutei_group": {
+            "syo_koutei_group_id": 1,
+            "koutei_set_id": 101,
+            "syo_koutei_group_name": "Small Process Group A",
+            "main_flag": true,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576080",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576083",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_syo_koutei_group_set": {
+            "syo_koutei_group_set_id": 1,
+            "syo_koutei_group_id": 1,
+            "syo_koutei_id": 501,
+            "syo_koutei_seq": 1,
+            "min_proc_syohin_su": 10,
+            "std_proc_syohin_su": 50,
+            "std_proc_sokudo": 1.5,
+            "hituyo_ninzu": 3,
+            "highskill_ninzu": 1,
+            "post_start_bef": 60,
+            "post_start_aft": 120,
+            "post_end_bef": 180,
+            "post_end_aft": 240,
+            "staff": "operator_001",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576089",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576091",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_syo_koutei_mst": {
+            "syo_koutei_id": 1,
+            "koutei_id": 201,
+            "syo_koutei_code": "SK001",
+            "syo_koutei_name": "Small Process 1",
+            "main_sub": "m",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576094",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576095",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_m_user_mst": {
+            "user_id": 1,
+            "han_id": 10,
+            "role_id": 2,
+            "staff_name": "John Doe",
+            "user_name": "johndoe",
+            "password": "hashed_password",
+            "kb_login_id": "kb_001",
+            "mail": "johndoe@example.com",
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576098",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576100",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    },
+    {
+        "s_s_kihon_setting": {
+            "kihon_id": 1,
+            "default_workset_id": 5,
+            "default_dai_chu_syo_kbn": "standard",
+            "disp_scall_d_tani": "1",
+            "disp_scall_d_hani": 30,
+            "disp_scall_c_tani": 3,
+            "disp_scall_c_hani": 15,
+            "disp_scall_s_tani": 30,
+            "disp_scall_s_hani": 60,
+            "deletedFlag": false,
+            "createdAt": "2025-02-24T07:13:17.576102",
+            "create_user": "admin",
+            "updata_ata": "2025-02-24T07:13:17.576104",
+            "update_user": "moderator",
+            "yobi": ""
+        }
+    }
+]

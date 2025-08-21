@@ -1,0 +1,32 @@
+> db.counters.find().pretty()
+{ "_id" : "s_d_gannt", "seq" : 9 }
+{ "_id" : "s_d_achievements_gannt", "seq" : 2 }
+{ "_id" : "s_d_kouteihyo", "seq" : 4 }
+{ "_id" : "s_m_production", "seq" : 2 }
+{ "_id" : "s_m_koutei_set", "seq" : 1 }
+{ "_id" : "s_d_role_controller", "seq" : 1 }
+{ "_id" : "s_d_syo_koutei_sou_list", "seq" : 2 }
+{ "_id" : "s_m_befaft_group", "seq" : 1 }
+{ "_id" : "s_m_befaft_group_syosai", "seq" : 1 }
+{ "_id" : "s_m_color_mst", "seq" : 5 }
+{ "_id" : "s_m_cool_day_mst", "seq" : 14 }
+{ "_id" : "s_m_cool_time_mst", "seq" : 6 }
+{ "_id" : "s_m_han_mst", "seq" : 1 }
+{ "_id" : "s_m_kado_dya_mst", "seq" : 2 }
+{ "_id" : "s_m_kado_time_mst", "seq" : 1 }
+{ "_id" : "s_m_konsai_group", "seq" : 1 }
+{ "_id" : "s_m_konsai_group_syosai", "seq" : 1 }
+{ "_id" : "s_m_koutei_mst", "seq" : 1 }
+{ "_id" : "s_m_main_gannt", "seq" : 1 }
+{ "_id" : "s_m_role_mst", "seq" : 1 }
+{ "_id" : "s_m_role_setting", "seq" : 1 }
+{ "_id" : "s_m_sagyo_mst", "seq" : 1 }
+{ "_id" : "s_m_seihin_mst", "seq" : 24 }
+{ "_id" : "s_m_souchi_mst", "seq" : 1 }
+{ "_id" : "s_m_store_mst", "seq" : 1 }
+{ "_id" : " s_m_syo_koutei_group", "seq" : 6 }
+{ "_id" : "s_m_syo_koutei_group", "seq" : 1 }
+{ "_id" : "s_m_syo_koutei_group_set", "seq" : 1 }
+{ "_id" : "s_m_syo_koutei_mst", "seq" : 1 }
+{ "_id" : "s_m_user_mst", "seq" : 1 }
+{ "_id" : "s_s_kihon_setting", "seq" : 1 }

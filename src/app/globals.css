@@ -1,0 +1,219 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+  --primary: #2da2bb;
+  --danger: #ff0000;
+  --gray-table: #eeeeee;
+  --primary-light: #2da2bb66;
+  --primary-s-light: #002060;
+  --background-cell-hover: #e6f7ff;
+  --border-input: #4472c4;
+  --btn-size-base: 16px;
+  --btn-padding-base: 16px;
+  --btn-disabled: #d1d1d1;
+  --btn-gray-danger: #db7c6f;
+  --toast-success: #198754;
+  --toast-error: #dc3545;
+}
+
+@font-face {
+  font-family: 'GenJyuuGothic';
+  src: url('/font/GenJyuuGothic-Normal.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+}
+
+/* Style Button */
+.btn-core {
+  @apply h-5 text-[11px] px-[10px] w-max font-bold rounded;
+}
+
+.btn-primary {
+  @apply btn-core;
+  background-color: var(--primary) !important;
+  color: white;
+}
+
+.btn-primary:hover {
+  @apply btn-core;
+  background-color: white !important;
+  color: var(--primary) !important;
+}
+
+.btn-default {
+  @apply btn-core;
+  background-color: white !important;
+  color: var(--primary);
+}
+
+.btn-default:hover {
+  @apply btn-core;
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.btn-danger {
+  @apply btn-core;
+  background-color: white !important;
+  color: var(--danger);
+}
+
+.btn-danger:hover {
+  @apply btn-core;
+  background-color: var(--btn-gray-danger) !important;
+  color: white !important;
+}
+
+.btn-disabled {
+  @apply btn-core;
+  background-color: var(--btn-disabled) !important;
+  color: white;
+  pointer-events: none;
+}
+
+.btn-hover-danger:hover {
+  @apply btn-core;
+  background-color: var(--danger) !important;
+  color: white !important;
+}
+
+.btn-gray {
+  @apply btn-core;
+  background-color: var(--btn-disabled) !important;
+  color: white;
+}
+
+.btn-gray:hover {
+  @apply btn-core;
+  background-color: var(--btn-gray-danger) !important;
+  color: white;
+}
+
+.btn-primary-dashboard {
+  @apply bg-primary-dashboard rounded-2xl text-white font-bold shadow-base border-primary-border-button-dashboard border;
+}
+
+/*
+* Config Input....
+*/
+.ant-form-item-explain-error {
+  @apply absolute right-0 leading-3 mt-1;
+}
+
+.ant-picker,
+.ant-input,
+.ant-input-number-input,
+.ant-select-selector,
+span.ant-checkbox-inner {
+  border: 1px solid #999999 !important;
+  border-radius: 3px !important;
+}
+
+.input-login .ant-input {
+  border: none !important;
+}
+
+.ant-select-clear {
+  right: 10px !important;
+  top: 44% !important;
+  font-size: 18px !important;
+  height: 18px !important;
+  width: 18px !important;
+}
+
+/*
+* Config Table Antd
+*/
+th.ant-table-cell {
+  color: white !important;
+  font-weight: bold;
+}
+
+td.ant-table-cell {
+  height: 40px !important;
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  background: var(--gray-table) !important;
+}
+
+.table__header__primary th.ant-table-cell {
+  padding: 4px !important;
+}
+
+/*
+* Style Custom Input Date ==================================
+*/
+
+.custom-input-date.ant-input::placeholder {
+  color: black !important;
+  font-weight: bold !important;
+}
+
+.custom-input-date .ant-input::placeholder {
+  color: black !important;
+  font-weight: bold !important;
+}
+
+.custom-input-date .ant-input {
+  padding: 4px !important;
+  color: black !important;
+  font-weight: bold !important;
+  border: none !important;
+}
+
+.custom-input-date.ant-input {
+  padding: 4px !important;
+  color: black !important;
+  font-weight: bold !important;
+  border: none !important;
+}
+
+.custom-input-date .ant-input-suffix {
+  font-weight: bold !important;
+  margin: 0px !important;
+}
+
+.ant-modal-content {
+  padding: 0px !important;
+}
+
+.custom-input-date.ant-input-outlined:focus-within {
+  box-shadow: none !important;
+}
+
+.ant-picker,
+.ant-input,
+.ant-input-number-input,
+span.ant-select-selection-item {
+  color: black;
+  font-weight: bold !important;
+}
+
+/*
+* Style Notification Toast ==================================
+*/
+@keyframes slide-in-right {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.notification-slide {
+  animation: slide-in-right 0.5s ease-in-out forwards;
+}
