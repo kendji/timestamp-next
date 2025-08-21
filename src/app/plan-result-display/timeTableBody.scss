@@ -1,0 +1,27 @@
+.time-table-body {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  th,
+  td {
+    padding: 0;
+    height: 24px;
+  }
+
+  tbody {
+    /*display: block;*/
+    /*overflow-y: auto;*/
+    width: 100%;
+    tr:nth-child(odd) td:nth-child(n + 1):nth-child(-n + 3) {
+      background-color: #ffffff;
+    }
+    tr:nth-child(even) td:nth-child(n + 1):nth-child(-n + 3) {
+      background-color: #efefef;
+    }
+  }
+}
+
+body {
+  min-width: 1280px;
+}

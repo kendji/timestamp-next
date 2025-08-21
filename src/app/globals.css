@@ -22,15 +22,15 @@
 }
 
 @font-face {
-  font-family: 'GenJyuuGothic';
-  src: url('/font/GenJyuuGothic-Normal.ttf') format('truetype');
+  font-family: "GenJyuuGothic";
+  src: url("/font/GenJyuuGothic-Normal.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
 
 body {
   color: rgb(var(--foreground-rgb));
-  background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+  background: #fff;
 }
 
 /* Style Button */
